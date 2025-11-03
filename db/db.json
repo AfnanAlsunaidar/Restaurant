@@ -1,0 +1,94 @@
+{
+  "users": [
+    {
+      "name": "Afnan",
+      "email": "alsonidar.afnan@gmail.com",
+      "password": "abc@123",
+      "id": "1"
+    },
+    {
+      "id": "57b3",
+      "name": "Tony",
+      "password": "ali123",
+      "email": "tony@ali"
+    },
+    {
+      "id": "3653",
+      "name": "bruce",
+      "password": "bruce123",
+      "email": "bruce@le"
+    },
+    {
+      "id": "e0ca",
+      "name": "abrar",
+      "password": "abrar123",
+      "email": "abrar@mm"
+    },
+    {
+      "id": "8c29",
+      "name": "aaa",
+      "password": "aaa123",
+      "email": "aaaa@nn"
+    },
+    {
+      "id": "d1a8",
+      "name": "Sam",
+      "password": "sam123",
+      "email": "sam@test"
+    },
+    {
+      "id": "61bd",
+      "name": "noor",
+      "password": "noor123",
+      "email": "noor@ss"
+    },
+    {
+      "id": "6c8b",
+      "name": "soony",
+      "password": "soony123",
+      "email": "soony@test"
+    },
+    {
+      "id": "7825",
+      "name": "sbb",
+      "password": "abb123",
+      "email": "sbb@"
+    },
+    {
+      "id": "68e1",
+      "name": "ddd",
+      "password": "dddfj123",
+      "email": "ddd@vvv"
+    },
+    {
+      "id": "d173",
+      "name": "fff",
+      "password": "ccc123",
+      "email": "fff@cc"
+    },
+    {
+      "id": "c02c",
+      "name": "fff",
+      "password": "ccc123",
+      "email": "fff@cc"
+    },
+    {
+      "id": "b5ae",
+      "name": "vvv",
+      "password": "vvv123",
+      "email": "vvv@ll"
+    },
+    {
+      "id": "c7f9",
+      "name": "lool",
+      "password": "123",
+      "email": "lool@ll"
+    },
+    {
+      "id": "16c9",
+      "name": "afnan",
+      "password": "afn123",
+      "email": "alsonidar.afnan@gmail.com"
+    }
+  ]
+}
